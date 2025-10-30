@@ -1,0 +1,382 @@
+/* 🩵 Container and Background */
+.login-container {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 0;
+}
+
+/* 🪩 Header Section */
+.header-section {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+  z-index: 1;
+}
+
+.logo-circle {
+  background: #fff;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+}
+
+.logo-circle img {
+  width: 60px;
+}
+
+.header-section h2 {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.header-section p {
+  font-size: 14px;
+  color: #eee;
+}
+
+/* 🧾 Login Box */
+.login-box {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 35px 40px;
+  width: 380px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* 💫 Login Heading */
+.login-box h3 {
+  text-align: center;
+  color: #222;
+  font-size: 24px;
+  margin-bottom: 2px;      /* small gap before the subtext */
+  margin-top: -6px;       /* moves the heading slightly up */
+  font-weight: 700;
+}
+
+
+.login-box label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* 🩶 Subtext below Login heading */
+/* 🩶 Subtext below Login heading */
+.login-subtext {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-top: 20px;        /* small gap below heading */
+  margin-bottom: 8px;    /* space before form fields */
+  font-weight: 400;
+}
+.radio-group label {
+  font-weight: 700; /* makes it bold */
+  color: #000; /* optional - to make it darker like Login */
+}
+
+
+
+.login-box input[type="email"],
+.login-box input[type="password"],
+.login-box input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.login-box input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+/* 💫 Login Type Row (Student vs Other SAME LINE, Professional Look) */
+.login-type-row {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 40px;
+  margin: 20px 0;
+  flex-wrap: nowrap; /* ✅ Keeps both radios in one line */
+}
+
+.login-type-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.role-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;          /* 💥 Same bold as Login */
+  color: #111;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.25s ease;
+}
+/* 🎨 Small, modern radio buttons */
+.login-type-option input[type="radio"],
+.role-option input[type="radio"] {
+  appearance: none;
+  width: 14px; /* ✅ small neat size */
+  height: 14px;
+  border: 2px solid #2b2a2a;
+  border-radius: 50%;
+  background-color: #fff;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.login-type-option input[type="radio"]:checked,
+.role-option input[type="radio"]:checked {
+  border: 4px solid #007bff;
+}
+
+.login-type-option:hover span {
+  color: #007bff;
+}
+
+/* 👨‍🏫 Role Row (Staff / Admin / Driver SAME LINE) */
+.role-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 15px;
+  flex-wrap: nowrap;
+  animation: fadeSlide 0.5s forwards;
+}
+
+/* Each role option inline */
+.role-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  position: relative;
+}
+
+/* ✅ Admin dropdown will appear BESIDE the Admin radio */
+.admin-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex-wrap: nowrap;
+}
+
+.admin-role span {
+  display: inline-block;
+  min-width: 50px; /* keeps Admin text readable beside dropdown */
+}
+
+/* ✨ Dropdown beside Admin */
+.subrole-select {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 6px;
+  padding: 4px 6px;
+  font-size: 13px;
+  border: 1px solid #007bff;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 135px; /* ✅ fixed width for consistent look */
+}
+
+.subrole-select:hover {
+  border-color: #0056b3;
+  box-shadow: 0 0 4px rgba(0, 91, 187, 0.2);
+}
+
+/* 🎫 Sub-role Badge (for Staff etc.) */
+/* ✅ Show selected Admin type beside Admin */
+.subrole-chip {
+  background: transparent;
+  color: #007bff;
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 6px;
+  animation: fadeSlide 0.4s ease-in-out;
+}
+
+/* 🔘 Login Button */
+.signin-btn {
+  width: 100%;
+  margin-top: 25px;
+  background: linear-gradient(90deg, #007bff, #0056d1);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signin-btn:hover {
+  background: linear-gradient(90deg, #0056d1, #0040a5);
+  transform: scale(1.02);
+}
+
+/* 🔗 Forgot / Signup Links */
+.forgot-container,
+.signup-redirect {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.forgot-link,
+.signup-link {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.forgot-link:hover,
+.signup-link:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+/* 🪟 Modal Styles (for Staff category if used) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.4s ease-in;
+}
+
+.modal-title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.modal-btn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.modal-btn:hover {
+  background: #0056b3;
+}
+
+.modal-close {
+  background: #ccc;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.modal-close:hover {
+  background: #999;
+}
+
+/* ✨ Smooth Fade Animations */
+.fade-in {
+  opacity: 0;
+  animation: fadeSlide 0.5s forwards;
+}
+
+.fade-slide {
+  opacity: 0;
+  animation: fadeSlide 0.6s forwards;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .login-type-row,
+  .role-row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .subrole-select {
+    margin-top: 5px;
+    width: 100%;
+  }
+}
